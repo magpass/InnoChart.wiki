@@ -8,7 +8,7 @@
 </td>
     <td>Line Chart<br><a href="#"><img width="133" src="https://camo.githubusercontent.com/368249ba5a7afc422e260c6f2f3294f3b285c55c/687474703a2f2f626c2e6f636b732e6f72672f6d626f73746f636b2f7261772f333838333234352f7468756d626e61696c2e706e67" data-canonical-src="http://bl.ocks.org/mbostock/raw/3883245/thumbnail.png"></a>
 </td>
-    <td>Bivariate Area Chart<br><a href="http://bl.ocks.org/mbostock/3884914"><img width="133" src="https://camo.githubusercontent.com/19b84e4f05c93398b742285b1104fa024857a7b2/687474703a2f2f626c2e6f636b732e6f72672f6d626f73746f636b2f7261772f333838343931342f7468756d626e61696c2e706e67" data-canonical-src="http://bl.ocks.org/mbostock/raw/3884914/thumbnail.png"></a>
+    <td>Bivariate Area Chart<br><a href="#"><img width="133" src="https://camo.githubusercontent.com/19b84e4f05c93398b742285b1104fa024857a7b2/687474703a2f2f626c2e6f636b732e6f72672f6d626f73746f636b2f7261772f333838343931342f7468756d626e61696c2e706e67" data-canonical-src="http://bl.ocks.org/mbostock/raw/3884914/thumbnail.png"></a>
 </td>
     <td>Multi-Series Line Chart<br><a href="#"><img width="133" src="https://camo.githubusercontent.com/373be78bbba2d281235f90cf9672c1972662bdcb/687474703a2f2f626c2e6f636b732e6f72672f6d626f73746f636b2f7261772f333838343935352f7468756d626e61696c2e706e67" data-canonical-src="http://bl.ocks.org/mbostock/raw/3884955/thumbnail.png"></a>
 </td>
